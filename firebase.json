@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "imamgo-f3700",
+          "appId": "1:925747097762:android:cdc5f7e301c928bee8a7fb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "imamgo-f3700",
+          "configurations": {
+            "android": "1:925747097762:android:cdc5f7e301c928bee8a7fb",
+            "ios": "1:925747097762:ios:69d12dde88b01ca9e8a7fb",
+            "macos": "1:925747097762:ios:69d12dde88b01ca9e8a7fb",
+            "web": "1:925747097762:web:66de3bbd54df1362e8a7fb"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
